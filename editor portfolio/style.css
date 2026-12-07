@@ -1,0 +1,267 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #111111;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #00e5ff;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 25px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+/* Home */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.small-text {
+    color: #00e5ff;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #00e5ff;
+    text-shadow: 0 0 15px #00e5ff;
+}
+
+.hero h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #aaaaaa;
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+    background: #00e5ff;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    box-shadow: 0 0 20px #00e5ff;
+    transform: translateY(-3px);
+}
+
+/* Common Sections */
+section {
+    padding: 75px 8%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.heading span {
+    color: #00e5ff;
+}
+
+/* About */
+.about-text {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    color: #bbbbbb;
+    line-height: 2;
+    font-size: 17px;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.skill {
+    background: #151515;
+    border: 1px solid #00e5ff;
+    padding: 17px 25px;
+    border-radius: 8px;
+    color: #00e5ff;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #00e5ff;
+    color: black;
+    box-shadow: 0 0 15px #00e5ff;
+}
+
+/* Reels */
+.reels-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.reel-card {
+    background: #151515;
+    padding: 12px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #252525;
+    transition: 0.3s;
+}
+
+.reel-card:hover {
+    border-color: #00e5ff;
+    transform: translateY(-5px);
+}
+
+.reel-card video {
+    width: 100%;
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #222222;
+}
+
+.reel-card h3 {
+    margin-top: 12px;
+    color: #00e5ff;
+}
+
+.reel-card p {
+    color: #aaaaaa;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+/* Contact */
+#contact {
+    text-align: center;
+    background: #111111;
+}
+
+.contact-text {
+    color: #aaaaaa;
+    margin-bottom: 20px;
+}
+
+.contact-links a {
+    color: #00e5ff;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 22px;
+    color: #888888;
+    background: #080808;
+}
+
+/* Responsive Design */
+@media (max-width: 850px) {
+    .reels-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 550px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .reels-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    section {
+        padding: 55px 5%;
+    }
+}
+.youtube-btn {
+    display: inline-block;
+    background-color: #ff0000;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.youtube-btn:hover {
+    background-color: #cc0000;
+    transform: scale(1.05);
+}
